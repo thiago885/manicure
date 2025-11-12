@@ -1,0 +1,5 @@
+{
+  "name": "Glamour Nails - Sistema de Gestão",
+  "description": "Um sistema completo para gestão de salão de manicure, incluindo agendamentos, controle financeiro e gerenciamento de clientes e funcionários. Integrado com Google Calendar e preparado para automações.",
+  "requestFramePermissions": []
+}
